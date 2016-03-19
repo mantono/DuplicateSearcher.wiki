@@ -1,0 +1,1 @@
+A master issue is the issue of two or more duplicate issues which were created first.

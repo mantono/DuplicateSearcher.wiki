@@ -1,0 +1,4 @@
+ - [egit](https://github.com/eclipse/egit-github/tree/master/org.eclipse.egit.github.core)
+ - [GSON](http://google.github.io/gson/apidocs/)
+ - [Snowball](http://snowballstem.org/)
+ - [Apache Commons/Levenshtein Distance](https://commons.apache.org/sandbox/commons-text/)

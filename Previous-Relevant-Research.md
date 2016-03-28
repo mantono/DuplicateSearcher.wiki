@@ -1,5 +1,4 @@
 * [Detection of duplicate defect reports using natural language processing](http://robots-fiuba.googlecode.com/svn/trunk/Paper-PLN/Detection%20of%20Duplicate%20Defect%20Reports%20Using%20Natural%20Language%20Processing.pdf)
-* [Software Reliability Growth Model with Bug Cycle and Duplicate Detection Techniques](http://ijsr.net/archive/v2i5/IJSRON1201374.pdf)
 * [Automated duplicate detection for bug tracking systems](http://cheetah.cs.virginia.edu/~weimer/p/weimer-dsn2008.pdf)
 * [An approach to detecting duplicate bug reports using natural language and execution information](http://sites.google.com/site/asergrp/projects/jazz/icse08-bugreports.pdf)
 * [Assisted detection of duplicate bug reports](http://www.cs.ubc.ca/grads/resources/thesis/Nov06/Hiew_Lyndon.pdf)

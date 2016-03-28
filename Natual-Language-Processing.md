@@ -1,0 +1,1 @@
+* [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/)

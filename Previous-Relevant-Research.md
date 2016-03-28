@@ -1,0 +1,2 @@
+* [Software Reliability Growth Model with Bug Cycle and Duplicate Detection Techniques](http://ijsr.net/archive/v2i5/IJSRON1201374.pdf)
+* [Automated duplicate detection for bug tracking systems](http://cheetah.cs.virginia.edu/~weimer/p/weimer-dsn2008.pdf)

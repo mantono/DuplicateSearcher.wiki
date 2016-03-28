@@ -1,0 +1,1 @@
+[The Vector Space Model - Stanford NLP - Professor Dan Jurafsky & Chris Manning ](https://www.youtube.com/watch?v=ZEkO8QSlynY)

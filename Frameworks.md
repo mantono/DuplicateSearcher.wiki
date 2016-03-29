@@ -2,3 +2,4 @@
  - [GSON](http://google.github.io/gson/apidocs/)
  - [Snowball](http://snowballstem.org/)
  - [Apache Commons/Levenshtein Distance](https://commons.apache.org/sandbox/commons-text/)
+ - [Weka Machine Learning Library](https://github.com/bnjmn/weka)

@@ -1,4 +1,4 @@
-**YouTube videos with Dan Jurafsky**
+######YouTube videos with Dan Jurafsky
 
 1. [19 - 1 - Introducing Ranked Retrieval](https://www.youtube.com/watch?v=5Gz3Hp217Io)
 2. [19 - 2 - Scoring with the Jaccard Coefficient](https://www.youtube.com/watch?v=Vbdki_gnnYM)
@@ -7,3 +7,6 @@
 5. [19 - 5 - TF-IDF Weighting-Stanford](https://www.youtube.com/watch?v=PhunzHqhKoQ)
 6. [19 - 6 - The Vector Space Model](https://www.youtube.com/watch?v=ZEkO8QSlynY)
 7. [19 - 7 - Calculating TF-IDF Cosine Scores](https://www.youtube.com/watch?v=E3shpvJUZ84)
+
+######Documents
+http://nlp.stanford.edu/IR-book/html/htmledition/the-vector-space-model-for-scoring-1.html

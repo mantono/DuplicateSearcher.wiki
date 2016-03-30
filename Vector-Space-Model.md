@@ -10,3 +10,4 @@
 
 ######Documents
 http://nlp.stanford.edu/IR-book/html/htmledition/the-vector-space-model-for-scoring-1.html
+https://www.jair.org/media/2934/live-2934-4846-jair.pdf

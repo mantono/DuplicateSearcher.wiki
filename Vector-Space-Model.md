@@ -15,3 +15,4 @@
 
 ######Code
 - http://stackoverflow.com/a/22913525
+- http://stackoverflow.com/questions/1746501/can-someone-give-an-example-of-cosine-similarity-in-a-very-simple-graphical-wa?lq=1 <--- Good summary

@@ -12,3 +12,6 @@
 - http://nlp.stanford.edu/IR-book/html/htmledition/the-vector-space-model-for-scoring-1.html
 - https://www.jair.org/media/2934/live-2934-4846-jair.pdf
 - http://conferences.inf.ed.ac.uk/cogsci2001/pdf-files/0576.pdf
+
+######Code
+- http://stackoverflow.com/a/22913525

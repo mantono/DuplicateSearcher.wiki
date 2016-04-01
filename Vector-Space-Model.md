@@ -8,6 +8,8 @@
 6. [19 - 6 - The Vector Space Model](https://www.youtube.com/watch?v=ZEkO8QSlynY)
 7. [19 - 7 - Calculating TF-IDF Cosine Scores](https://www.youtube.com/watch?v=E3shpvJUZ84)
 
+[Doing it right with log10 and zero terms](https://youtu.be/43WvJU4LaUg?t=249)
+
 ######Documents
 - http://nlp.stanford.edu/IR-book/html/htmledition/the-vector-space-model-for-scoring-1.html
 - https://www.jair.org/media/2934/live-2934-4846-jair.pdf

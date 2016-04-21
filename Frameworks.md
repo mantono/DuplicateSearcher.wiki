@@ -3,4 +3,5 @@
  - [Snowball](http://snowballstem.org/)
  - [Apache Commons/Levenshtein Distance](https://commons.apache.org/sandbox/commons-text/)
  - [Weka Machine Learning Library](https://github.com/bnjmn/weka)
+ - [JWI](http://projects.csail.mit.edu/jwi/)
  - [WordNet](http://wordnet.princeton.edu/wordnet/download/current-version/#nix)

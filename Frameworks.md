@@ -5,3 +5,4 @@
  - [Weka Machine Learning Library](https://github.com/bnjmn/weka)
  - [JWI](http://projects.csail.mit.edu/jwi/)
  - [WordNet](http://wordnet.princeton.edu/wordnet/download/current-version/#nix)
+ - [english-words](https://github.com/dwyl/english-words)
